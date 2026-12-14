@@ -1,0 +1,40 @@
+model:
+  pretrained: "Qwen/Qwen2.5-7B-Instruct"
+  dtype: "float16"           # Match T4 GPUs (bfloat16 lacks T4 tensor core support)
+  load_in_4bit: true         # QLoRA 4-bit NF4 base weights to fit DPO in 16GB T4 VRAM
+
+data:
+  train_path: "data/processed/train.jsonl"
+  val_path: "data/processed/val.jsonl"
+
+lora:                        # Paper (arXiv:2501.05032 Table 3) low-rank LoRA setup
+  r: 8
+  lora_alpha: 4
+  lora_dropout: 0.05
+  target_modules: "all-linear"
+  bias: "none"
+  task_type: "CAUSAL_LM"
+
+dpo:                         # Paper hyperparameters + T4/EDA bounds
+  beta: 0.1
+  learning_rate: 2.0e-4
+  num_train_epochs: 1
+  per_device_train_batch_size: 2
+  per_device_eval_batch_size: 4
+  gradient_accumulation_steps: 8
+  warmup_steps: 10
+  optim: "adamw_bnb_8bit"
+  max_length: 1024           # Covers 99.96% of cleaned sequences from EDA
+  fp16: true
+  gradient_checkpointing: true
+  logging_steps: 10
+  eval_strategy: "steps"
+  eval_steps: 50
+  save_strategy: "steps"
+  save_steps: 50
+  save_total_limit: 2
+  max_steps: -1              # -1 = full 1 epoch (~474 steps); set e.g. 5 for smoke test
+  seed: 42
+  report_to: "none"
+
+output_dir: "checkpoints/qwen25-7b-humanlike-dpo"

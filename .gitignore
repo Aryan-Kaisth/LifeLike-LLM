@@ -1,0 +1,57 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info/
+
+# Virtual environments & local secrets
+.venv/
+.env
+.env.*
+!.env.example
+
+# Test, lint, Gradio, HF & notebook caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+.gradio/
+flagged/
+.cache/
+.hf_cache/
+
+# Editor, OS & temp files
+.vscode/
+.idea/
+*.swp
+*.tmp
+*.bak
+*~
+.DS_Store
+Thumbs.db
+
+# Large raw/processed data artifacts (keep manifests tracked)
+data/raw/*
+data/processed/*.jsonl
+data/processed/*.parquet
+
+# Training artifacts, model weights & logs (keep saved evals & lightweight metadata tracked)
+outputs/*
+!outputs/evals/
+!outputs/evals/**
+checkpoints/
+checkpoint/*
+!checkpoint/README.md
+!checkpoint/adapter_config.json
+!checkpoint/all_results.json
+!checkpoint/train_results.json
+!checkpoint/trainer_state.json
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.log

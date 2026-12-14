@@ -1,0 +1,23 @@
+model:
+  pretrained: "Qwen/Qwen2.5-7B-Instruct"
+  peft: null               # LoRA adapter path after DPO (null for baseline)
+  dtype: "float16"         # Use float16 on T4 GPUs (bfloat16 lacks T4 tensor core support)
+  parallelize: true        # Shard model across 2x 16GB T4 GPUs
+  batch_size: "auto"
+
+lm_eval:
+  chat_tasks:              # 0-shot chat instruction tasks (run with apply_chat_template=True)
+    - "leaderboard_ifeval"
+  fewshot_tasks:           # Few-shot tasks (run with apply_chat_template=False per Leaderboard v2)
+    - "leaderboard_bbh"
+    - "leaderboard_math_hard"
+  num_fewshot: null        # null = use each task's official leaderboard default (0 / 3 / 4)
+  limit: null              # null = full benchmark; set e.g. 50 for fast smoke tests
+
+in_domain:
+  test_path: "data/processed/test.jsonl"
+  max_samples: null        # null = all 447 rows
+  max_new_tokens: 768
+  batch_size: 8
+
+output_dir: "outputs/eval"

@@ -1,0 +1,4 @@
+accelerate>=1.16.0
+peft>=0.22.0
+pyyaml>=6.0.4
+transformers>=5.26.0

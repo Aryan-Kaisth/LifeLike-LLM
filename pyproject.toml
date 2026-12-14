@@ -1,0 +1,55 @@
+[project]
+name = "lifelike-llm"
+version = "0.1.0"
+description = "DPO alignment pipeline to make Qwen2.5-7B-Instruct more conversational and lifelike."
+readme = "README.md"
+authors = [
+    { name = "Aryan-Kaisth", email = "aryankaisthpvt@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "accelerate>=1.16.0",
+    "bitsandbytes>=0.50.2",
+    "datasets>=5.2.0",
+    "emoji>=2.16.0",
+    "lm-eval[ifeval,math]>=0.4.13",
+    "pandas>=3.1.2",
+    "peft>=0.22.0",
+    "pyarrow>=26.0.1",
+    "pyyaml>=6.0.4",
+    "torch>=2.15.0",
+    "transformers>=5.26.0",
+    "trl>=1.19.0",
+]
+
+[project.scripts]
+lifelike-llm = "lifelike_llm:main"
+lifelike-prepare = "lifelike_llm.prepare_data:main"
+
+[build-system]
+requires = ["uv_build>=0.12.7,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+app = [
+    "gradio>=5.0.0",
+    "spaces>=0.30.0",
+]
+dev = [
+    "pytest>=8.3.0",
+]
+eda = [
+    "ipykernel>=7.4.0",
+    "matplotlib>=3.11.2",
+    "seaborn>=0.13.2",
+]
+
+[tool.uv.sources]
+torch = [
+    { index = "pytorch-cu134", marker = "sys_platform == 'linux' or sys_platform == 'win32'" },
+]
+
+[[tool.uv.index]]
+name = "pytorch-cu134"
+url = "https://download.pytorch.org/whl/cu134"
+explicit = true

@@ -1,0 +1,294 @@
+{
+  "run_name": "base",
+  "model": {
+    "pretrained": "Qwen/Qwen2.5-7B-Instruct",
+    "peft": null,
+    "dtype": "float16",
+    "parallelize": true,
+    "batch_size": "auto",
+    "batch_size_by_eval": {
+      "in_domain": "auto",
+      "leaderboard_ifeval": "auto",
+      "leaderboard_bbh": 4,
+      "leaderboard_math_hard": 4
+    }
+  },
+  "lm_eval": {
+    "leaderboard_ifeval": {
+      "name": "leaderboard_ifeval",
+      "alias": "leaderboard_ifeval",
+      "sample_len": 541,
+      "prompt_level_strict_acc,none": 0.7024029574861368,
+      "prompt_level_strict_acc_stderr,none": 0.019674812004413393,
+      "inst_level_strict_acc,none": 0.7913669064748201,
+      "inst_level_strict_acc_stderr,none": "N/A",
+      "prompt_level_loose_acc,none": 0.7245841035120147,
+      "prompt_level_loose_acc_stderr,none": 0.01922392319624193,
+      "inst_level_loose_acc,none": 0.8081534772182254,
+      "inst_level_loose_acc_stderr,none": "N/A"
+    },
+    "leaderboard_bbh": {
+      "overall": {
+        "alias": "leaderboard_bbh",
+        "name": "leaderboard_bbh",
+        "sample_len": 5761,
+        "acc_norm,none": 0.5521610831452872,
+        "acc_norm_stderr,none": 0.006215043531733045,
+        "sample_count": {
+          "acc_norm,none": 5761
+        }
+      },
+      "subtasks": {
+        "leaderboard_bbh_boolean_expressions": {
+          "name": "leaderboard_bbh_boolean_expressions",
+          "alias": "leaderboard_bbh_boolean_expressions",
+          "sample_len": 250,
+          "acc_norm,none": 0.84,
+          "acc_norm_stderr,none": 0.023232714782060626
+        },
+        "leaderboard_bbh_causal_judgement": {
+          "name": "leaderboard_bbh_causal_judgement",
+          "alias": "leaderboard_bbh_causal_judgement",
+          "sample_len": 187,
+          "acc_norm,none": 0.5668449197860963,
+          "acc_norm_stderr,none": 0.03633267411102591
+        },
+        "leaderboard_bbh_date_understanding": {
+          "name": "leaderboard_bbh_date_understanding",
+          "alias": "leaderboard_bbh_date_understanding",
+          "sample_len": 250,
+          "acc_norm,none": 0.56,
+          "acc_norm_stderr,none": 0.03145724452223569
+        },
+        "leaderboard_bbh_disambiguation_qa": {
+          "name": "leaderboard_bbh_disambiguation_qa",
+          "alias": "leaderboard_bbh_disambiguation_qa",
+          "sample_len": 250,
+          "acc_norm,none": 0.696,
+          "acc_norm_stderr,none": 0.029150213374159652
+        },
+        "leaderboard_bbh_formal_fallacies": {
+          "name": "leaderboard_bbh_formal_fallacies",
+          "alias": "leaderboard_bbh_formal_fallacies",
+          "sample_len": 250,
+          "acc_norm,none": 0.636,
+          "acc_norm_stderr,none": 0.030491555220405475
+        },
+        "leaderboard_bbh_geometric_shapes": {
+          "name": "leaderboard_bbh_geometric_shapes",
+          "alias": "leaderboard_bbh_geometric_shapes",
+          "sample_len": 250,
+          "acc_norm,none": 0.512,
+          "acc_norm_stderr,none": 0.03167708558254714
+        },
+        "leaderboard_bbh_hyperbaton": {
+          "name": "leaderboard_bbh_hyperbaton",
+          "alias": "leaderboard_bbh_hyperbaton",
+          "sample_len": 250,
+          "acc_norm,none": 0.536,
+          "acc_norm_stderr,none": 0.031603975145223735
+        },
+        "leaderboard_bbh_logical_deduction_five_objects": {
+          "name": "leaderboard_bbh_logical_deduction_five_objects",
+          "alias": "leaderboard_bbh_logical_deduction_five_objects",
+          "sample_len": 250,
+          "acc_norm,none": 0.52,
+          "acc_norm_stderr,none": 0.03166085340849512
+        },
+        "leaderboard_bbh_logical_deduction_seven_objects": {
+          "name": "leaderboard_bbh_logical_deduction_seven_objects",
+          "alias": "leaderboard_bbh_logical_deduction_seven_objects",
+          "sample_len": 250,
+          "acc_norm,none": 0.496,
+          "acc_norm_stderr,none": 0.0316851985511992
+        },
+        "leaderboard_bbh_logical_deduction_three_objects": {
+          "name": "leaderboard_bbh_logical_deduction_three_objects",
+          "alias": "leaderboard_bbh_logical_deduction_three_objects",
+          "sample_len": 250,
+          "acc_norm,none": 0.744,
+          "acc_norm_stderr,none": 0.027657108718204846
+        },
+        "leaderboard_bbh_movie_recommendation": {
+          "name": "leaderboard_bbh_movie_recommendation",
+          "alias": "leaderboard_bbh_movie_recommendation",
+          "sample_len": 250,
+          "acc_norm,none": 0.664,
+          "acc_norm_stderr,none": 0.029933259094191533
+        },
+        "leaderboard_bbh_navigate": {
+          "name": "leaderboard_bbh_navigate",
+          "alias": "leaderboard_bbh_navigate",
+          "sample_len": 250,
+          "acc_norm,none": 0.684,
+          "acc_norm_stderr,none": 0.02946265759857865
+        },
+        "leaderboard_bbh_object_counting": {
+          "name": "leaderboard_bbh_object_counting",
+          "alias": "leaderboard_bbh_object_counting",
+          "sample_len": 250,
+          "acc_norm,none": 0.4,
+          "acc_norm_stderr,none": 0.031046021028253316
+        },
+        "leaderboard_bbh_penguins_in_a_table": {
+          "name": "leaderboard_bbh_penguins_in_a_table",
+          "alias": "leaderboard_bbh_penguins_in_a_table",
+          "sample_len": 146,
+          "acc_norm,none": 0.5547945205479452,
+          "acc_norm_stderr,none": 0.04127264774457449
+        },
+        "leaderboard_bbh_reasoning_about_colored_objects": {
+          "name": "leaderboard_bbh_reasoning_about_colored_objects",
+          "alias": "leaderboard_bbh_reasoning_about_colored_objects",
+          "sample_len": 250,
+          "acc_norm,none": 0.62,
+          "acc_norm_stderr,none": 0.030760116042626098
+        },
+        "leaderboard_bbh_ruin_names": {
+          "name": "leaderboard_bbh_ruin_names",
+          "alias": "leaderboard_bbh_ruin_names",
+          "sample_len": 250,
+          "acc_norm,none": 0.608,
+          "acc_norm_stderr,none": 0.030938207620401222
+        },
+        "leaderboard_bbh_salient_translation_error_detection": {
+          "name": "leaderboard_bbh_salient_translation_error_detection",
+          "alias": "leaderboard_bbh_salient_translation_error_detection",
+          "sample_len": 250,
+          "acc_norm,none": 0.536,
+          "acc_norm_stderr,none": 0.031603975145223735
+        },
+        "leaderboard_bbh_snarks": {
+          "name": "leaderboard_bbh_snarks",
+          "alias": "leaderboard_bbh_snarks",
+          "sample_len": 178,
+          "acc_norm,none": 0.7134831460674157,
+          "acc_norm_stderr,none": 0.033984455265461594
+        },
+        "leaderboard_bbh_sports_understanding": {
+          "name": "leaderboard_bbh_sports_understanding",
+          "alias": "leaderboard_bbh_sports_understanding",
+          "sample_len": 250,
+          "acc_norm,none": 0.684,
+          "acc_norm_stderr,none": 0.02946265759857865
+        },
+        "leaderboard_bbh_temporal_sequences": {
+          "name": "leaderboard_bbh_temporal_sequences",
+          "alias": "leaderboard_bbh_temporal_sequences",
+          "sample_len": 250,
+          "acc_norm,none": 0.548,
+          "acc_norm_stderr,none": 0.03153986449255664
+        },
+        "leaderboard_bbh_tracking_shuffled_objects_five_objects": {
+          "name": "leaderboard_bbh_tracking_shuffled_objects_five_objects",
+          "alias": "leaderboard_bbh_tracking_shuffled_objects_five_objects",
+          "sample_len": 250,
+          "acc_norm,none": 0.208,
+          "acc_norm_stderr,none": 0.02572139890141637
+        },
+        "leaderboard_bbh_tracking_shuffled_objects_seven_objects": {
+          "name": "leaderboard_bbh_tracking_shuffled_objects_seven_objects",
+          "alias": "leaderboard_bbh_tracking_shuffled_objects_seven_objects",
+          "sample_len": 250,
+          "acc_norm,none": 0.176,
+          "acc_norm_stderr,none": 0.024133497525457123
+        },
+        "leaderboard_bbh_tracking_shuffled_objects_three_objects": {
+          "name": "leaderboard_bbh_tracking_shuffled_objects_three_objects",
+          "alias": "leaderboard_bbh_tracking_shuffled_objects_three_objects",
+          "sample_len": 250,
+          "acc_norm,none": 0.268,
+          "acc_norm_stderr,none": 0.02806876238252672
+        },
+        "leaderboard_bbh_web_of_lies": {
+          "name": "leaderboard_bbh_web_of_lies",
+          "alias": "leaderboard_bbh_web_of_lies",
+          "sample_len": 250,
+          "acc_norm,none": 0.532,
+          "acc_norm_stderr,none": 0.031621252575725574
+        }
+      }
+    },
+    "leaderboard_math_hard": {
+      "overall": {
+        "alias": "leaderboard_math_hard",
+        "name": "leaderboard_math_hard",
+        "sample_len": 1324,
+        "exact_match,none": 0.37613293051359514,
+        "exact_match_stderr,none": 0.012180561550417716,
+        "sample_count": {
+          "exact_match,none": 1324
+        }
+      },
+      "subtasks": {
+        "leaderboard_math_algebra_hard": {
+          "name": "leaderboard_math_algebra_hard",
+          "alias": "leaderboard_math_algebra_hard",
+          "sample_len": 307,
+          "exact_match,none": 0.6547231270358306,
+          "exact_match_stderr,none": 0.027180151468618418,
+          "exact_match_original,none": 0.4560260586319218,
+          "exact_match_original_stderr,none": 0.028472340234571382
+        },
+        "leaderboard_math_counting_and_prob_hard": {
+          "name": "leaderboard_math_counting_and_prob_hard",
+          "alias": "leaderboard_math_counting_and_prob_hard",
+          "sample_len": 123,
+          "exact_match,none": 0.3902439024390244,
+          "exact_match_stderr,none": 0.04416377855732611,
+          "exact_match_original,none": 0.3008130081300813,
+          "exact_match_original_stderr,none": 0.041520737685514286
+        },
+        "leaderboard_math_geometry_hard": {
+          "name": "leaderboard_math_geometry_hard",
+          "alias": "leaderboard_math_geometry_hard",
+          "sample_len": 132,
+          "exact_match,none": 0.2727272727272727,
+          "exact_match_stderr,none": 0.03891143863671391,
+          "exact_match_original,none": 0.1893939393939394,
+          "exact_match_original_stderr,none": 0.03423357968392221
+        },
+        "leaderboard_math_intermediate_algebra_hard": {
+          "name": "leaderboard_math_intermediate_algebra_hard",
+          "alias": "leaderboard_math_intermediate_algebra_hard",
+          "sample_len": 280,
+          "exact_match,none": 0.1392857142857143,
+          "exact_match_stderr,none": 0.02072911170255923,
+          "exact_match_original,none": 0.05714285714285714,
+          "exact_match_original_stderr,none": 0.013896384488969144
+        },
+        "leaderboard_math_num_theory_hard": {
+          "name": "leaderboard_math_num_theory_hard",
+          "alias": "leaderboard_math_num_theory_hard",
+          "sample_len": 154,
+          "exact_match,none": 0.35064935064935066,
+          "exact_match_stderr,none": 0.0385771769990912,
+          "exact_match_original,none": 0.21428571428571427,
+          "exact_match_original_stderr,none": 0.03317288314377314
+        },
+        "leaderboard_math_prealgebra_hard": {
+          "name": "leaderboard_math_prealgebra_hard",
+          "alias": "leaderboard_math_prealgebra_hard",
+          "sample_len": 193,
+          "exact_match,none": 0.5181347150259067,
+          "exact_match_stderr,none": 0.03606065001832916,
+          "exact_match_original,none": 0.46113989637305697,
+          "exact_match_original_stderr,none": 0.03597524411734576
+        },
+        "leaderboard_math_precalculus_hard": {
+          "name": "leaderboard_math_precalculus_hard",
+          "alias": "leaderboard_math_precalculus_hard",
+          "sample_len": 135,
+          "exact_match,none": 0.14814814814814814,
+          "exact_match_stderr,none": 0.030688647610352705,
+          "exact_match_original,none": 0.08888888888888889,
+          "exact_match_original_stderr,none": 0.02458425268352428
+        }
+      }
+    }
+  },
+  "in_domain": {
+    "num_samples": 447,
+    "preds_file": "in_domain_preds.jsonl"
+  }
+}

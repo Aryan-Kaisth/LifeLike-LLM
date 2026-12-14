@@ -1,0 +1,9 @@
+model:
+  pretrained: "Qwen/Qwen2.5-7B-Instruct"
+  peft: "Aryankaisth/Qwen2.5-7B-Instruct-LifeLike-DPO"
+  dtype: "bfloat16"          # Target HF Spaces ZeroGPU in native bfloat16
+
+generation:
+  temperature: 1.0
+  top_p: 0.9
+  max_new_tokens: 512

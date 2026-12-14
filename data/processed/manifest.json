@@ -1,0 +1,32 @@
+{
+  "cleaning_stats": {
+    "raw_rows": 10884,
+    "dropped_null_rows": 0,
+    "dropped_duplicate_prompt_rows": 1956,
+    "dropped_invalid_or_degenerate_rows": 0,
+    "final_clean_rows": 8928
+  },
+  "splits": {
+    "train": {
+      "rows": 7589,
+      "prompt_regime_counts": {
+        "short": 4517,
+        "long": 3072
+      }
+    },
+    "val": {
+      "rows": 892,
+      "prompt_regime_counts": {
+        "short": 531,
+        "long": 361
+      }
+    },
+    "test": {
+      "rows": 447,
+      "prompt_regime_counts": {
+        "short": 266,
+        "long": 181
+      }
+    }
+  }
+}
