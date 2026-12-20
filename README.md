@@ -112,7 +112,10 @@ During EDA ([`notebooks/01_eda.ipynb`](notebooks/01_eda.ipynb)), even after remo
 | **Residual emojis** | `0.0%` (`0/447`) | **`1.6%`** (`7/447`) | Despite stripping `100%` of training emojis, the base instruct prior still emits an occasional casual emoji (`😴`, etc.). |
 | **Invented personal anecdotes** | Declines as AI | Shares first-person stories | On opinion/lifestyle questions (*"Have you tried intermittent fasting?"*), DPO invents relatable human stories instead of refusing—desirable for casual chat, unsuitable for factual grounding without system prompts. |
 
----
+## Some Examples
+![ex_1](assets/response_001.png)
+![ex_2](assets/response_002.png)
+![ex_3](assets/response_003.png)
 
 ## EDA & Preprocessing
 
