@@ -1,4 +1,4 @@
-![LifeLike LLM — An LLM that sounds human](assets/banner.jpg)
+![LifeLike LLM — An LLM that sounds human](assets/banner.png)
 
 # LifeLike LLM
 

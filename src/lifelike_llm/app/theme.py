@@ -14,7 +14,7 @@ _STATIC_DIR = _APP_DIR / "static"
 _TEMPLATES_DIR = _APP_DIR / "templates"
 _BANNER_DATA_URI = (
     "data:image/jpeg;base64,"
-    + base64.b64encode((_STATIC_DIR / "masthead_banner.jpg").read_bytes()).decode("ascii")
+    + base64.b64encode((_STATIC_DIR / "masthead_banner.png").read_bytes()).decode("ascii")
 )
 
 FONTS_HEAD_HTML = (
