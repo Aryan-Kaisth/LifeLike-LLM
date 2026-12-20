@@ -115,7 +115,6 @@ During EDA ([`notebooks/01_eda.ipynb`](notebooks/01_eda.ipynb)), even after remo
 ## Some Examples
 ![ex_1](assets/response_001.png)
 ![ex_2](assets/response_002.png)
-![ex_3](assets/response_003.png)
 
 ## EDA & Preprocessing
 
