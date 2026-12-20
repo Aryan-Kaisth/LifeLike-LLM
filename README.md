@@ -2,7 +2,7 @@
 
 # LifeLike LLM
 
-LifeLike-LLM is a [`Qwen/Qwen2.5-7B-Instruct`](https://huggingface.co/Qwen/Qwen2.5-7B-Instruct) model trained with Direct Preference Optimization (DPO) using QLoRA on [`HumanLLMs/Human-Like-DPO-Dataset`](https://huggingface.co/datasets/HumanLLMs/Human-Like-DPO-Dataset) to align it to be more human-like—eliminating robotic AI disclaimers and producing warm, conversational responses while preserving instruction-following and reasoning performance.
+LifeLike-LLM is a [`Qwen/Qwen2.5-7B-Instruct`](https://huggingface.co/Qwen/Qwen2.5-7B-Instruct) model trained with Direct Preference Optimization (DPO) using QLoRA on [`HumanLLMs/Human-Like-DPO-Dataset`](https://huggingface.co/datasets/HumanLLMs/Human-Like-DPO-Dataset) to align it to be more human-like eliminating robotic AI disclaimers and producing warm, conversational responses while preserving instruction-following and reasoning performance.
 
 - **Live Space (ZeroGPU):** https://huggingface.co/spaces/Aryankaisth/LifeLike-LLM
 - **LoRA Adapter:** https://huggingface.co/Aryankaisth/Qwen2.5-7B-Instruct-LifeLike-DPO
